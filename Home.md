@@ -6,7 +6,7 @@ Rather than using the SAP IDE the project was created on my dev pc using VS code
 
 Once this repo is downloaded/cloned to a folder on your dev pc do the following:
 
-* Download the OpenUI5 Runtime .zip file (http://openui5.org/download.html) into the _/webapp_ folder and extract it (click NO when it tries to overwrite the Index.html file). This will create a _webapp/resource_s folder which contain the OpenUI5 library.
+* Download the OpenUI5 Runtime .zip file (http://openui5.org/download.html) into the _/webapp_ folder and extract it (click NO when it tries to overwrite the Index.html file). This will create a _webapp/resources_ folder which contain the OpenUI5 library.
 
 You need a local web server (localhost) to run the application on your dev pc; I used a node.js webserver called [lite-server](https://www.npmjs.com/package/lite-server) which is based on [BrowserSync](https://www.browsersync.io/).
 
