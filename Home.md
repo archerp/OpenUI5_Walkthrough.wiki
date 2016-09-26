@@ -39,7 +39,7 @@ Note, the setting "terminal.integrated.shell.windows" sets the terminal in VS Co
 
 Now when you update the code in VS Code the browser should refresh automatically.
 
-Note, two files are included in the repo to configure lite-server:
+Note, two files are included in this repo which configure lite-server:
 
-* package.json - this configures the npm start command to run lite-server with the config file  
-* .lite_server/bs-config.json - this identifies the SAPUI5 file extensions which trigger a reload of the application
+* _package.json_ - this configures the npm start command to run lite-server with the config file  
+* _.lite_server/bs-config.json _- this identifies the SAPUI5 file extensions which trigger a reload of the application
