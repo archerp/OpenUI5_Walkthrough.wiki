@@ -1,4 +1,4 @@
-## Project created by following OpenUI5 Walkthrough tutorial 
+## OpenUI5 Walkthrough Tutorial Using VS Code
 
 The OpenUI5 Walkthrough tutorial is located [here](https://openui5.hana.ondemand.com/#docs/guide/3da5f4be63264db99f2e5b04c5e853db.html)
 
