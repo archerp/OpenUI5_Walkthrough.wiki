@@ -1,4 +1,4 @@
-# Project created by following OpenUI5 Walkthrough tutorial 
+## Project created by following OpenUI5 Walkthrough tutorial 
 
 The OpenUI5 Walkthrough tutorial is located [here](https://openui5.hana.ondemand.com/#docs/guide/3da5f4be63264db99f2e5b04c5e853db.html)
 
@@ -43,3 +43,19 @@ Note, two files are included in this repo which configure lite-server:
 
 * _package.json_ - this configures the npm start command to run lite-server with the config file  
 * _.lite_server/bs-config.json _- this identifies the SAPUI5 file extensions which trigger a reload of the application
+
+### Accessing Northwind OData Service
+
+In step 26 of the tutorial the application is set to access the Northwind OData server. However because of [Same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) you need to access the service via a proxy (in the SAP Web IDE it is done by defining destinations). With VS Code is used the online proxy cors-anywhere.herokuapp.com (i.e. just prefix the service uri with https://cors-anywhere.herokuapp.com/ and it should work).
+
+So the definition of the Northwind datasource in the manifest.json files looks like this:
+
+        "dataSources": {
+            "invoiceRemote": {
+                "uri": "https://cors-anywhere.herokuapp.com/services.odata.org/Northwind/Northwind.svc/",
+                "type": "OData",
+                "settings": {
+                "odataVersion": "2.0"
+                }
+            }
+        }
