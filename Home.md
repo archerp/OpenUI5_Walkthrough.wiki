@@ -41,12 +41,12 @@ Now when you update the code in VS Code the browser should refresh automatically
 
 Note, two files are included in this repo which configure lite-server:
 
-* _package.json_ - this configures the npm start command to run lite-server with the config file  
-* _.lite_server/bs-config.json _- this identifies the SAPUI5 file extensions which trigger a reload of the application
+* _package.json_ - this configures the npm start command to run lite-server with the config file (bs-config.json)
+* _.lite_server/bs-config.json_ - this identifies the SAPUI5 file extensions which trigger a reload of the application
 
 ### Accessing Northwind OData Service
 
-In step 26 of the tutorial the application is set to access the Northwind OData server. However because of [Same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) you need to access the service via a proxy (in the SAP Web IDE it is done by defining destinations). With VS Code is used the online proxy cors-anywhere.herokuapp.com (i.e. just prefix the service uri with https://cors-anywhere.herokuapp.com/ and it should work).
+In step 26 of the tutorial the application is set to access the Northwind OData server. However because of [Same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy) you need to access the service via a proxy (in the SAP Web IDE it is done by defining destinations). With VS Code I used the online proxy cors-anywhere.herokuapp.com (i.e. just prefix the service uri with https://cors-anywhere.herokuapp.com/ and it should work).
 
 So the definition of the Northwind datasource in the manifest.json files looks like this:
 
