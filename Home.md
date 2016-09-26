@@ -1,0 +1,40 @@
+# Project created by following OpenUI5 Walkthrough tutorial 
+
+The OpenUI5 Walkthrough tutorial is located [here](https://openui5.hana.ondemand.com/#docs/guide/3da5f4be63264db99f2e5b04c5e853db.html)
+
+Rather than using the SAP IDE the project was created on my dev pc using VS code.
+
+Once this repo is downloaded/cloned to a folder on your dev pc do the following:
+
+* Download the OpenUI5 Runtime .zip file (http://openui5.org/download.html) into the _/webapp_ folder and extract it (click NO when it tries to overwrite the Index.html file). This will create a _webapp/resource_s folder which contain the OpenUI5 library.
+
+You need a local web server (localhost) to run the application on your dev pc; I used a node.js webserver called [lite-server](https://www.npmjs.com/package/lite-server) which is based on [BrowserSync](https://www.browsersync.io/).
+
+To set up lite-server (assuming node.js and npm are already installed):
+
+* Open a terminal (in VS Code Ctrl+') and cd to the /webapp folder then enter the command:
+`npm install lite-server --save-dev`
+
+To run lite-server and start up your application enter the following command in the terminal:
+`npm start`
+
+The application should then open in Chrome.
+
+To get lite-server to auto refresh as you make changes to code you need to update the VS Code settings as follows:
+* From VS Code _File_ menu select_ Preferences->User Settings_ which opens a _settings.json_ file
+* Add "files.autoSave" and "files.autoSaveDelay" to the _settings.json_ file as follows:
+
+`// Place your settings in this file to overwrite the default settings`
+`{`
+    `"files.autoSave": "afterDelay",`
+    `"files.autoSaveDelay": 1000,`
+    `"terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe"`
+`}`
+
+Note the setting "terminal.integrated.shell.windows" sets the terminal in VS Code as git bash instead of windows cmd which is just down to preference.
+
+Now when you update the code in VS Code the browser should refresh automatically.
+
+Note two files are included in the repo to configure lite-server:
+_package.json_
+_.lite_server/bs-config.json_
