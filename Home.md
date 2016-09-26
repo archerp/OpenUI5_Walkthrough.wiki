@@ -4,9 +4,13 @@ The OpenUI5 Walkthrough tutorial is located [here](https://openui5.hana.ondemand
 
 Rather than using the SAP IDE the project was created on my dev pc using VS Code.
 
-Once this repo is downloaded/cloned to a folder on your dev pc do the following:
+### Download code
+
+* Download/clone this repo to a folder on your dev pc; the application code is in the _/webapp_ folder
 
 * Download the OpenUI5 Runtime .zip file (http://openui5.org/download.html) into the _/webapp_ folder and extract it (click NO when it tries to overwrite the Index.html file). This will create a _webapp/resources_ folder which contain the OpenUI5 library.
+
+### Set up Localhost
 
 You need a local web server (localhost) to run the application on your dev pc; I have used a node.js webserver called [lite-server](https://www.npmjs.com/package/lite-server) which is based on [BrowserSync](https://www.browsersync.io/).
 
@@ -21,6 +25,8 @@ To set up lite-server (assuming node.js and npm are already installed):
 `npm start`
 
 * The application should then open in Chrome.
+
+### Set up lite-server to auto refresh browser when you edit in VS Code 
 
 To get lite-server to auto refresh as you make changes to code you need to update the VS Code settings as follows:
 * From VS Code _File_ menu select_ Preferences->User Settings_ which opens a _settings.json_ file
