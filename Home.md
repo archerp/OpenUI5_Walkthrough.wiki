@@ -13,12 +13,14 @@ You need a local web server (localhost) to run the application on your dev pc; I
 To set up lite-server (assuming node.js and npm are already installed):
 
 * Open a terminal (in VS Code Ctrl+') and cd to the /webapp folder then enter the command:
+
 `npm install lite-server --save-dev`
 
-To run lite-server and start up your application enter the following command in the terminal:
+* Run lite-server and start up your application by entering the following command in the terminal:
+
 `npm start`
 
-The application should then open in Chrome.
+* The application should then open in Chrome.
 
 To get lite-server to auto refresh as you make changes to code you need to update the VS Code settings as follows:
 * From VS Code _File_ menu select_ Preferences->User Settings_ which opens a _settings.json_ file
@@ -36,5 +38,7 @@ Note the setting "terminal.integrated.shell.windows" sets the terminal in VS Cod
 Now when you update the code in VS Code the browser should refresh automatically.
 
 Note two files are included in the repo to configure lite-server:
+
 _package.json_
+
 _.lite_server/bs-config.json_
