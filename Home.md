@@ -2,13 +2,13 @@
 
 The OpenUI5 Walkthrough tutorial is located [here](https://openui5.hana.ondemand.com/#docs/guide/3da5f4be63264db99f2e5b04c5e853db.html)
 
-Rather than using the SAP IDE the project was created on my dev pc using VS code.
+Rather than using the SAP IDE the project was created on my dev pc using VS Code.
 
 Once this repo is downloaded/cloned to a folder on your dev pc do the following:
 
 * Download the OpenUI5 Runtime .zip file (http://openui5.org/download.html) into the _/webapp_ folder and extract it (click NO when it tries to overwrite the Index.html file). This will create a _webapp/resources_ folder which contain the OpenUI5 library.
 
-You need a local web server (localhost) to run the application on your dev pc; I used a node.js webserver called [lite-server](https://www.npmjs.com/package/lite-server) which is based on [BrowserSync](https://www.browsersync.io/).
+You need a local web server (localhost) to run the application on your dev pc; I have used a node.js webserver called [lite-server](https://www.npmjs.com/package/lite-server) which is based on [BrowserSync](https://www.browsersync.io/).
 
 To set up lite-server (assuming node.js and npm are already installed):
 
@@ -42,7 +42,7 @@ Now when you update the code in VS Code the browser should refresh automatically
 Note, two files are included in this repo which configure lite-server:
 
 * _package.json_ - this configures the npm start command to run lite-server with the config file (bs-config.json)
-* _.lite_server/bs-config.json_ - this identifies the SAPUI5 file extensions which trigger a reload of the application
+* _.lite_server/bs-config.json_ - this identifies the OpenUI5 file extensions and is needed to trigger a reload of the application whenever a file with one of these extensions is modified.
 
 ### Accessing Northwind OData Service
 
