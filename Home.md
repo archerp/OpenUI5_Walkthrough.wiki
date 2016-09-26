@@ -27,18 +27,19 @@ To get lite-server to auto refresh as you make changes to code you need to updat
 * Add "files.autoSave" and "files.autoSaveDelay" to the _settings.json_ file as follows:
 
 `// Place your settings in this file to overwrite the default settings`
+
 `{`
+
     `"files.autoSave": "afterDelay",`
     `"files.autoSaveDelay": 1000,`
     `"terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe"`
 `}`
 
-Note the setting "terminal.integrated.shell.windows" sets the terminal in VS Code as git bash instead of windows cmd which is just down to preference.
+Note, the setting "terminal.integrated.shell.windows" sets the terminal in VS Code as git bash instead of windows cmd which is just down to preference.
 
 Now when you update the code in VS Code the browser should refresh automatically.
 
-Note two files are included in the repo to configure lite-server:
+Note, two files are included in the repo to configure lite-server:
 
-_package.json_
-
-_.lite_server/bs-config.json_
+* package.json - this configures the npm start command to run lite-server with the config file  
+* .lite_server/bs-config.json - this identifies the SAPUI5 file extensions which trigger a reload of the application
