@@ -26,6 +26,11 @@ To set up lite-server (assuming node.js and npm are already installed):
 
 * The application should then open in Chrome.
 
+Note, two files are included in this repo which configure lite-server:
+
+* _package.json_ - this configures the npm start command to run lite-server with the config file (bs-config.json)
+* _.lite_server/bs-config.json_ - this identifies the OpenUI5 file extensions and is needed to trigger a reload of the application whenever a file with one of these extensions is modified.
+
 ### Set up lite-server to auto refresh browser when you edit in VS Code 
 
 To get lite-server to auto refresh as you make changes to code you need to update the VS Code settings as follows:
@@ -44,11 +49,6 @@ To get lite-server to auto refresh as you make changes to code you need to updat
 Note, the setting "terminal.integrated.shell.windows" sets the terminal in VS Code as git bash instead of windows cmd which is just down to preference.
 
 Now when you update the code in VS Code the browser should refresh automatically.
-
-Note, two files are included in this repo which configure lite-server:
-
-* _package.json_ - this configures the npm start command to run lite-server with the config file (bs-config.json)
-* _.lite_server/bs-config.json_ - this identifies the OpenUI5 file extensions and is needed to trigger a reload of the application whenever a file with one of these extensions is modified.
 
 ### Accessing Northwind OData Service
 
